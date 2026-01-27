@@ -3,31 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Pawanputra Solution builds smart embedded and IoT solutions. Discover Agni Rakshak, our fire safety and gas leak detection device." />
-  <title>Pawanputra Solution | Smart Embedded & IoT</title>
+  <meta name="description" content="Pawanputra Solutions builds safety-critical IoT and embedded systems for flame failure detection, gas safety, and sensor-based monitoring — designed for Indian conditions." />
+  <title>Pawanputra Solutions | Safety-Critical IoT & Embedded Systems</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Pawanputra Solution home">
-        <div class="brand-mark" aria-hidden="true">PS</div>
-        <span class="brand-text">Pawanputra Solution</span>
+      <a class="brand" href="#top" aria-label="Pawanputra Solutions home">
+        <div class="brand-mark" aria-hidden="true"><img src="./assets/img/logo.svg" alt="Pawanputra Solutions Logo" /></div>
+        <span class="brand-text">Pawanputra Solutions</span>
       </a>
       <nav class="main-nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
         <ul id="nav-menu" class="nav-list">
-          <li><a href="#solutions">Solutions</a></li>
-          <li><a href="#product">Agni Rakshak</a></li>
-          <li><a href="#how-it-works">How It Works</a></li>
-          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#product">Agnirakshak</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <a class="cta ghost" href="#contact">Talk to us</a>
+      <a class="cta ghost" href="#contact">Partner With Us</a>
     </div>
   </header>
 
@@ -35,117 +35,163 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Smart Embedded & IoT</p>
-          <h1 id="hero-title">Building safer, smarter environments with edge intelligence</h1>
-          <p class="lede">We design connected devices that prevent incidents before they happen. Agni Rakshak detects fire risks and gas leaks in real-time, protecting homes, factories, and critical infrastructure.</p>
+          <p class="eyebrow">Safety-Critical IoT</p>
+          <h1 id="hero-title">Preventing Gas & Fire Accidents with Intelligent IoT Safety Systems</h1>
+          <p class="lede">Designing reliable, safety-critical embedded and IoT products for Indian homes, kitchens, and infrastructure.</p>
           <div class="actions">
-            <a class="cta" href="#product">Explore Agni Rakshak</a>
-            <a class="cta ghost" href="#solutions">See solutions</a>
+            <a class="cta" href="#product">Explore Our Safety Solutions</a>
+            <a class="cta ghost" href="#contact">Partner With Us</a>
           </div>
           <div class="trust">
             <span class="dot" aria-hidden="true"></span>
-            <p>Edge-ready hardware, cloud visibility, and 24/7 safety-first design.</p>
+            <p>Engineering-first approach with fail-safe design</p>
           </div>
         </div>
         <div class="hero-visual" role="presentation">
           <div class="glow"></div>
-          <img src="https://via.placeholder.com/520x360" alt="Placeholder device render" loading="lazy" />
-          <div class="stat-card" aria-label="Live safety status">
-            <p class="stat-label">Live environment</p>
-            <p class="stat-value">Safe · 0 incidents</p>
-            <p class="stat-sub">Auto-escalation ready</p>
+          <div class="hero-diagram">
+            <div class="diagram-node sensor">
+              <span class="node-icon">🔥</span>
+              <span class="node-label">Flame Sensor</span>
+            </div>
+            <div class="diagram-node gas">
+              <span class="node-icon">💨</span>
+              <span class="node-label">Gas Detection</span>
+            </div>
+            <div class="diagram-center">
+              <span class="center-label">Fail-Safe Logic</span>
+            </div>
+            <div class="diagram-node alert">
+              <span class="node-icon">🔔</span>
+              <span class="node-label">Alert System</span>
+            </div>
+            <div class="diagram-node cloud">
+              <span class="node-icon">📊</span>
+              <span class="node-label">Monitoring</span>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="pillars" id="solutions" aria-labelledby="pillars-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Solutions</p>
-          <h2 id="pillars-title">From sensor to cloud, we cover the stack</h2>
-          <p class="section-lede">Reusable modules accelerate your roadmap: certified sensors, rugged enclosures, OTA firmware, and secure APIs.</p>
-        </div>
-        <div class="card-grid" id="pillar-grid"></div>
       </div>
     </section>
 
     <section class="product" id="product" aria-labelledby="product-title">
       <div class="container product-grid">
         <div class="product-media" role="presentation">
-          <div class="mesh"></div>
-          <img src="https://via.placeholder.com/520x360" alt="Placeholder image for Agni Rakshak" loading="lazy" />
+          <img style="object-fit: contain;" src="./assets/img/agnirakshak.PNG" alt="Agnirakshak Flame Failure & Gas Safety System Device" />
         </div>
         <div class="product-copy">
-          <p class="eyebrow">Agni Rakshak</p>
-          <h2 id="product-title">Proactive fire safety & gas leak detection</h2>
-          <p class="section-lede">Edge intelligence spots anomalies instantly. Built for factories, kitchens, server rooms, and fleet depots.</p>
+          <p class="eyebrow">Agnirakshak</p>
+          <h2 id="product-title">Flame Failure & Gas Safety System</h2>
+          <p class="section-lede">A safety-first embedded system designed specifically for Indian LPG kitchens and environments.</p>
           <ul class="feature-list" id="product-feature-list"></ul>
           <div class="actions">
-            <a class="cta" href="#contact">Request a demo</a>
-            <a class="cta ghost" href="#faq">See FAQ</a>
+            <a class="cta" href="#contact">View Product Overview</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="steps" id="how-it-works" aria-labelledby="steps-title">
+    <section class="why-section" id="why" aria-labelledby="why-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">How it works</p>
-          <h2 id="steps-title">Simple rollout, measurable safety</h2>
-          <p class="section-lede">Deploy in days: drop-in sensors, connect securely, monitor from anywhere.</p>
+          <p class="eyebrow">Our Philosophy</p>
+          <h2 id="why-title">Why Safety-Critical Systems Need More Than Sensors</h2>
         </div>
-        <div class="steps-grid" id="steps-grid"></div>
+        <div class="why-grid" id="why-grid"></div>
       </div>
     </section>
 
-    <section class="cta-banner" aria-labelledby="cta-title">
+    <section class="capabilities" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What We Do</p>
+          <h2 id="capabilities-title">Our Engineering Capabilities</h2>
+        </div>
+        <div class="capabilities-grid" id="capabilities-grid"></div>
+      </div>
+    </section>
+
+    <section class="use-cases" id="use-cases" aria-labelledby="use-cases-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Applications</p>
+          <h2 id="use-cases-title">Where Our Systems Work</h2>
+        </div>
+        <div class="use-cases-grid" id="use-cases-grid"></div>
+      </div>
+    </section>
+
+    <section class="vision-banner" aria-labelledby="vision-title">
       <div class="container banner">
         <div>
-          <p class="eyebrow">Why now</p>
-          <h2 id="cta-title">Prevent incidents before they spark</h2>
-          <p class="section-lede">Safety, compliance, and uptime—all with one device.</p>
+          <p class="eyebrow">Our Vision</p>
+          <h2 id="vision-title">Building India's Safety-Critical IoT Infrastructure</h2>
+          <p class="section-lede">Pawanputra Solutions is evolving from focused safety products into a scalable IoT platform for homes, kitchens, and infrastructure — designed in India, for India, and beyond.</p>
         </div>
-        <a class="cta" href="#contact">Schedule a call</a>
       </div>
     </section>
 
-    <section class="faq" id="faq" aria-labelledby="faq-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">FAQ</p>
-          <h2 id="faq-title">Answers for fast decisions</h2>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-content">
+          <p class="eyebrow">About Us</p>
+          <h2 id="about-title">About Pawanputra Solutions</h2>
+          <p>Pawanputra Solutions is an IoT and embedded systems product company focused on building safety-critical technology for Indian conditions.</p>
+          <p>We design and engineer flame failure detection, gas safety, and sensor-based monitoring systems with a strong emphasis on reliability, fail-safe design, and real-world deployment.</p>
+          <p>Our approach is engineering-first — combining embedded firmware, electronics design, and IoT connectivity to create systems that can scale from homes to commercial and industrial environments.</p>
+          <p>Agnirakshak, our flame and gas safety system, is our market-entry product and the first step toward a broader vision of safety-focused IoT infrastructure.</p>
         </div>
-        <div class="faq-list" id="faq-list"></div>
+        
       </div>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="container contact-grid">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title">Let’s tailor a safety plan</h2>
-          <p class="section-lede">Tell us about your facility and risk profile. We’ll respond within one business day.</p>
+          <p class="eyebrow">Get In Touch</p>
+          <h2 id="contact-title">Let's Build Safer Systems Together</h2>
+          <p class="section-lede">We're open to partnerships, pilot projects, and institutional enquiries.</p>
+          <div class="contact-types">
+            <div class="contact-type">
+              <span class="contact-icon">🤝</span>
+              <span>Partner / Pilot Projects</span>
+            </div>
+            <div class="contact-type">
+              <span class="contact-icon">🚀</span>
+              <span>Incubators & Grant Programs</span>
+            </div>
+            <div class="contact-type">
+              <span class="contact-icon">🏢</span>
+              <span>B2B & Institutional Enquiries</span>
+            </div>
+          </div>
           <div class="contact-meta">
-            <p><strong>Email:</strong> hello@pawanputra.example</p>
-            <p><strong>Phone:</strong> +91 00000 00000</p>
+            <p><strong>Email:</strong> hello@pawanputra.in</p>
           </div>
         </div>
-        <form class="contact-form" aria-label="Contact form">
+        <form class="contact-form" aria-label="Contact form" action="mailto:hello@pawanputra.in" method="post" enctype="text/plain">
           <label for="name">Name</label>
           <input id="name" name="name" type="text" placeholder="Your name" required />
 
           <label for="email">Email</label>
           <input id="email" name="email" type="email" placeholder="you@example.com" required />
 
-          <label for="company">Company</label>
-          <input id="company" name="company" type="text" placeholder="Company name" />
+          <label for="organization">Organization</label>
+          <input id="organization" name="organization" type="text" placeholder="Organization name" />
 
-          <label for="message">What do you want to protect?</label>
-          <textarea id="message" name="message" rows="4" placeholder="Factory, kitchen, server room..." required></textarea>
+          <label for="enquiry-type">Enquiry Type</label>
+          <select id="enquiry-type" name="enquiry-type">
+            <option value="">Select type...</option>
+            <option value="partner">Partner / Pilot Project</option>
+            <option value="incubator">Incubator / Grant Program</option>
+            <option value="b2b">B2B / Institutional</option>
+            <option value="other">Other</option>
+          </select>
 
-          <button class="cta" type="submit">Send</button>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements..." required></textarea>
+
+          <button class="cta" type="submit">Send Enquiry</button>
         </form>
       </div>
     </section>
@@ -154,19 +200,22 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="brand" href="#top" aria-label="Pawanputra Solution home">
-          <div class="brand-mark" aria-hidden="true">PS</div>
-          <span class="brand-text">Pawanputra Solution</span>
+        <a class="brand" href="#top" aria-label="Pawanputra Solutions home">
+          <div class="brand-mark" aria-hidden="true">
+            <img src="./assets/img/logo.svg" alt="Pawanputra Solutions Logo" />
+          </div>
+          <span class="brand-text">Pawanputra Solutions</span>
         </a>
-        <p class="footer-copy">Smart embedded and IoT solutions for safer spaces.</p>
+        <p class="footer-copy">Safety-critical IoT & embedded systems for Indian conditions.</p>
       </div>
       <div class="footer-links">
-        <a href="#solutions">Solutions</a>
-        <a href="#product">Agni Rakshak</a>
+        <a href="#product">Agnirakshak</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
       <div class="footer-legal">
-        <p>© <span id="year"></span> Pawanputra Solution. All rights reserved.</p>
+        <p>© <span id="year"></span> Pawanputra Solutions. All rights reserved.</p>
       </div>
     </div>
   </footer>

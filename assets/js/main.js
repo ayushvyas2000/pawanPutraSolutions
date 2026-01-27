@@ -34,11 +34,13 @@ function tagRevealTargets() {
   const selectors = [
     ".hero-copy",
     ".hero-visual",
-    ".card",
     ".product-copy",
     ".product-media",
-    ".step",
-    ".faq-item",
+    ".why-card",
+    ".capability-item",
+    ".use-case-item",
+    ".about-content",
+    ".founder-card",
     ".contact-grid > div",
     ".contact-form",
     ".banner",
@@ -53,7 +55,7 @@ function tagRevealTargets() {
 
 function initRevealAnimations() {
   const prefersReducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
+    "(prefers-reduced-motion: reduce)",
   ).matches;
   const targets = document.querySelectorAll(".reveal");
 
@@ -73,7 +75,7 @@ function initRevealAnimations() {
         }
       });
     },
-    { threshold: 0.2, rootMargin: "0px 0px -10% 0px" }
+    { threshold: 0.15, rootMargin: "0px 0px -5% 0px" },
   );
 
   targets.forEach((el) => observer.observe(el));
@@ -85,6 +87,48 @@ function wireForm() {
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const submit = form.querySelector("button[type='submit']");
-    if (submit) submit.textContent = "Sent";
+    const formData = new FormData(form);
+    const name = String(formData.get("name") || "").trim();
+    const email = String(formData.get("email") || "").trim();
+    const organization = String(formData.get("organization") || "").trim();
+    const enquiryType = String(formData.get("enquiry-type") || "").trim();
+    const message = String(formData.get("message") || "").trim();
+
+    const subject = name
+      ? `New enquiry from ${name}`
+      : "New enquiry from website";
+
+    const bodyLines = [
+      `Name: ${name || "-"}`,
+      `Email: ${email || "-"}`,
+      `Organization: ${organization || "-"}`,
+      `Enquiry Type: ${enquiryType || "-"}`,
+      "",
+      "Message:",
+      message || "-",
+    ];
+
+    const mailto = `mailto:hello@pawanputra.in?subject=${encodeURIComponent(
+      subject,
+    )}&body=${encodeURIComponent(bodyLines.join("\n"))}`;
+
+    if (submit) {
+      submit.textContent = "Opening email client…";
+    }
+
+    const openEmailClient = () => {
+      window.location.href = mailto;
+      window.setTimeout(() => {
+        window.open(mailto, "_self");
+      }, 150);
+    };
+
+    openEmailClient();
+
+    if (submit) {
+      window.setTimeout(() => {
+        submit.textContent = "Send Enquiry";
+      }, 1500);
+    }
   });
 }

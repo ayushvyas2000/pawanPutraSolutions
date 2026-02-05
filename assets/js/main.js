@@ -108,7 +108,7 @@ function wireForm() {
       message || "-",
     ];
 
-    const mailto = `mailto:hello@pawanputra.in?subject=${encodeURIComponent(
+    const mailto = `mailto:info@pawanputrasolutions.com?subject=${encodeURIComponent(
       subject,
     )}&body=${encodeURIComponent(bodyLines.join("\n"))}`;
 
